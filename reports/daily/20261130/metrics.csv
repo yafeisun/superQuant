@@ -1,0 +1,2 @@
+status,start_date,end_date,start_equity,end_equity,total_return,max_drawdown,fills,closed_trades,winning_trades,win_rate,total_cost,rejections
+ok,2021-01-04,2026-11-30,1000000.0,1018791.02,0.018791,-0.457833,423,246,81,0.329268,44455.1819,176
