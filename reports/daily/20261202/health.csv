@@ -1,0 +1,11 @@
+symbol,name,generated_at,latest,pct_chg,turnover_rate,pe,amount,total_market_cap,float_market_cap,is_st,is_suspended,is_limit_up,is_limit_down,block_reasons,tradable,health_score
+002922.SZ,伊戈尔,2026-12-02T05:43:37,20.43,2.61,2.77,32.31,215824647.0,8633369137.32,7809622384.68,False,False,False,False,,True,100.0
+003018.SZ,金富科技,2026-12-02T05:43:37,29.77,2.83,1.9,38.52,160441310.77,9600156782.58,8469908932.809999,False,False,False,False,,True,100.0
+002917.SZ,金奥博,2026-12-02T05:43:37,9.17,1.33,1.56,25.04,37076168.0,3187622186.49,2388253800.24,False,False,False,False,,True,92.0
+003020.SZ,立方制药,2026-12-02T05:43:37,13.67,1.41,1.55,21.46,35899959.8,3119748508.06,2304054645.85,False,False,False,False,,True,92.0
+002896.SZ,中大力德,2026-12-02T05:43:37,57.06,0.19,2.55,162.02,286013097.16,11213583550.2,11213583550.2,False,False,False,False,pe_out_of_range,False,85.0
+002871.SZ,伟隆股份,2026-12-02T05:43:37,13.22,2.24,1.38,32.08,27003136.0,3329507830.9,1977125071.66,False,False,False,False,amount_too_low,False,80.0
+002923.SZ,润都股份,2026-12-02T05:43:37,8.45,1.56,1.32,32.35,28628340.0,2829848266.7,2180641501.35,False,False,False,False,amount_too_low,False,80.0
+003023.SZ,彩虹集团,2026-12-02T05:43:37,20.51,2.4,1.81,221.05,39095294.0,2160556216.0,2156097629.1400003,False,False,False,False,pe_out_of_range,False,77.0
+002875.SZ,安奈儿,2026-12-02T05:43:37,10.1,1.71,1.5,20073.45,31517237.12,2129796292.0,2129796292.0,False,False,False,False,pe_out_of_range,False,77.0
+003025.SZ,思进智能,2026-12-02T05:43:37,10.78,0.94,0.92,20.85,22407058.3,3061019355.24,2440763714.62,False,False,False,False,amount_too_low,False,72.0
