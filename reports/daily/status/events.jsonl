@@ -71,3 +71,4 @@
 {"generated_at": "2026-12-02T05:45:40", "job": "after_close", "status": "ok", "severity": "info", "trading_day": "2026-12-02", "message": "after-close selection completed", "details": {"output_dir": "reports/daily/20261202", "eligible_symbols": 4}}
 {"generated_at": "2026-12-03T10:11:14", "job": "after_close", "status": "ok", "severity": "info", "trading_day": "2026-12-03", "message": "after-close selection completed", "details": {"output_dir": "reports/daily/20261203", "eligible_symbols": 6}}
 {"generated_at": "2026-12-04T16:55:54", "job": "after_close", "status": "skipped_non_trading_day", "severity": "info", "trading_day": "2026-12-05", "message": "target date is not an A-share trading day", "details": {}}
+{"generated_at": "2026-12-07T21:50:01", "job": "after_close", "status": "ok", "severity": "info", "trading_day": "2026-12-07", "message": "after-close selection completed", "details": {"output_dir": "reports/daily/20261207", "eligible_symbols": 7}}
