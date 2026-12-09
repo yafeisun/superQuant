@@ -1,0 +1,4 @@
+job_type: after_close
+config: configs/smallcap_best.yaml
+signal_date: 2026-12-09
+generated_at: 2026-12-09T23:25:18

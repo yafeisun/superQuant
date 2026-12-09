@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T20:21:38",
+  "generated_at": "2026-12-09T23:25:18",
   "job": "after_close",
   "status": "ok",
   "severity": "info",
-  "trading_day": "2026-12-08",
+  "trading_day": "2026-12-09",
   "message": "after-close selection completed",
   "details": {
-    "output_dir": "reports/daily/20261208",
-    "eligible_symbols": 8
+    "output_dir": "reports/daily/20261209",
+    "eligible_symbols": 6
   }
 }
