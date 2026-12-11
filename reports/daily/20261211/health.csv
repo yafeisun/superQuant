@@ -1,0 +1,15 @@
+symbol,name,generated_at,latest,pct_chg,turnover_rate,pe,amount,total_market_cap,float_market_cap,is_st,is_suspended,is_limit_up,is_limit_down,block_reasons,tradable,health_score
+003017.SZ,大洋生物,2026-12-11T01:29:32,18.16,-0.33,0.18,20.09,2725216.8,1830528000.0,1516016485.44,False,False,False,False,turnover_too_low;amount_too_low,False,60.0
+003020.SZ,立方制药,2026-12-11T01:29:32,13.62,-1.45,0.09,21.38,1965346.2,3108337577.16,2295627233.1,False,False,False,False,turnover_too_low;amount_too_low,False,60.0
+003025.SZ,思进智能,2026-12-11T01:29:32,10.53,-1.59,0.05,20.37,1178163.0,2990030965.74,2384159732.37,False,False,False,False,turnover_too_low;amount_too_low,False,60.0
+003018.SZ,金富科技,2026-12-11T01:29:32,27.15,-2.37,0.04,35.13,3079010.0,8755265591.1,7724488663.95,False,False,False,False,turnover_too_low;amount_too_low,False,60.0
+002922.SZ,伊戈尔,2026-12-11T01:29:32,18.95,-2.82,0.03,29.97,1910160.0,8007946409.799999,7243873920.2,False,False,False,False,turnover_too_low;amount_too_low,False,60.0
+603655.SH,朗博科技,2026-12-11T01:29:32,21.28,-1.98,0.03,51.55,665011.0,2255680000.0,2255680000.0,False,False,False,False,turnover_too_low;amount_too_low,False,60.0
+002917.SZ,金奥博,2026-12-11T01:29:32,8.57,-1.83,0.01,23.41,208251.0,2979053668.29,2231988557.04,False,False,False,False,turnover_too_low;amount_too_low,False,60.0
+002871.SZ,伟隆股份,2026-12-11T01:29:32,12.5,-1.65,0.0,30.33,10000.0,3148173062.5,1869445037.5,False,False,False,False,turnover_too_low;amount_too_low,False,60.0
+002909.SZ,集泰股份,2026-12-11T01:29:32,5.06,-1.94,0.1,-192.67,1838298.0,1973399999.9999998,1924962557.9799998,False,False,False,False,turnover_too_low;amount_too_low;pe_out_of_range,False,45.0
+603679.SH,华体科技,2026-12-11T01:29:32,16.78,-1.87,0.1,-40.1,3036283.0,2981574721.26,2981574721.26,False,False,False,False,turnover_too_low;amount_too_low;pe_out_of_range,False,45.0
+003023.SZ,彩虹集团,2026-12-11T01:29:32,21.64,-0.23,0.09,233.23,2016315.0,2279592224.0,2274887990.96,False,False,False,False,turnover_too_low;amount_too_low;pe_out_of_range,False,45.0
+002903.SZ,宇环数控,2026-12-11T01:29:32,20.0,-2.25,0.07,-103.61,1488000.0,3113230000.0,2159078980.0,False,False,False,False,turnover_too_low;amount_too_low;pe_out_of_range,False,45.0
+002915.SZ,中欣氟材,2026-12-11T01:29:32,12.75,-1.92,0.03,-549.36,976650.0,4274734957.5,3837677529.0,False,False,False,False,turnover_too_low;amount_too_low;pe_out_of_range,False,45.0
+002875.SZ,安奈儿,2026-12-11T01:29:32,10.21,-2.11,0.0,20292.07,62281.0,2152992093.2000003,2152992093.2000003,False,False,False,False,turnover_too_low;amount_too_low;pe_out_of_range,False,45.0
