@@ -1,12 +1,9 @@
 {
-  "generated_at": "2026-12-11T01:30:44",
+  "generated_at": "2026-12-12T01:27:13",
   "job": "after_close",
-  "status": "no_eligible_symbols",
-  "severity": "warning",
-  "trading_day": "2026-12-11",
-  "message": "health filters removed all symbols",
-  "details": {
-    "output_dir": "reports/daily/20261211",
-    "health_rows": 14
-  }
+  "status": "skipped_non_trading_day",
+  "severity": "info",
+  "trading_day": "2026-12-12",
+  "message": "target date is not an A-share trading day",
+  "details": {}
 }
