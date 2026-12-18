@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T15:05:20",
+  "generated_at": "2026-12-18T15:02:21",
   "job": "after_close",
-  "status": "no_eligible_symbols",
-  "severity": "warning",
-  "trading_day": "2026-12-17",
-  "message": "health filters removed all symbols",
+  "status": "ok",
+  "severity": "info",
+  "trading_day": "2026-12-18",
+  "message": "after-close selection completed",
   "details": {
-    "output_dir": "reports/daily/20261217",
-    "health_rows": 0
+    "output_dir": "reports/daily/20261218",
+    "eligible_symbols": 3
   }
 }
