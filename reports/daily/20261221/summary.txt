@@ -1,0 +1,17 @@
+signal_date: 2026-12-21
+trading_day_index: 1446
+equity: 1013311.35
+cash: 1013311.35
+rebalance_day: False
+next_rebalance_in_trading_days: 14
+planned_orders: 0
+
+selected_by_momentum:
+  1. 002922.SZ momentum=6.85% close=20.58
+  2. 003015.SZ momentum=2.67% close=11.9
+  3. 003025.SZ momentum=-1.10% close=11.73
+  4. 002923.SZ momentum=-7.30% close=8.64
+  5. 003017.SZ momentum=-11.37% close=18.94
+
+order_plan:
+  HOLD
