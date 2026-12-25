@@ -1,6 +1,6 @@
 job_type: intraday_watch
 config: configs/smallcap_best.yaml
 watch_date: 20261225
-last_changed_time: 1957
+last_changed_time: 2232
 signal_date: 2026-12-25
-generated_at: 2026-12-25T19:58:24+08:00
+generated_at: 2026-12-25T22:33:41+08:00
