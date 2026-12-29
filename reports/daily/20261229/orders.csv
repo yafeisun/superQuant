@@ -1,1 +1,2 @@
-
+symbol,side,quantity,reference_close,estimated_price,estimated_value,estimated_cost,decision,reason,strategy_reason
+003025.SZ,BUY,69200,12.28,12.2837,850030.93,255.01,BLOCK,order_value_limit,rebalance_buy

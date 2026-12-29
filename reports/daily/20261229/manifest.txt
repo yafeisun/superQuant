@@ -1,4 +1,4 @@
-job_type: after_close_no_eligible_symbols
+job_type: after_close
 config: configs/smallcap_best.yaml
 signal_date: 2026-12-29
-generated_at: 2026-12-28T18:59:24
+generated_at: 2026-12-29T16:31:13

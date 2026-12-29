@@ -1,7 +1,16 @@
 signal_date: 2026-12-29
-status: no_eligible_symbols
-planned_orders: 0
-reason: health_data_missing_or_all_symbols_filtered
+trading_day_index: 640
+equity: 1000000.00
+cash: 1000000.00
+rebalance_day: True
+next_rebalance_in_trading_days: 0
+planned_orders: 1
+
+selected_by_momentum:
+  1. 003025.SZ momentum=8.58% close=12.28
+  2. 002922.SZ momentum=-5.38% close=18.98
+  3. 002917.SZ momentum=-9.24% close=8.84
+  4. 003018.SZ momentum=-19.18% close=24.77
 
 order_plan:
-  HOLD
+  BUY 003025.SZ qty=69200 value=850030.93 decision=BLOCK reason=order_value_limit
