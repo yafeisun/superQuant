@@ -1,14 +1,14 @@
 {
   "allowed_orders": [],
   "blocked_orders": [],
-  "cash": "906676.21",
-  "equity": "906676.21",
-  "fingerprint": "7891d59e239582e5bf971d450c76439f6476fce0080ddec2104c1af0404a2be4",
+  "cash": "1088235.94",
+  "equity": "1088235.94",
+  "fingerprint": "59d756c326f886a552301bce969c377019043207d425dcc42bc1f4cfa121ca84",
   "metrics": {
-    "max_drawdown": -0.479672,
-    "total_cost": 74485.9984,
-    "total_return": -0.093324,
-    "win_rate": 0.342784
+    "max_drawdown": -0.385916,
+    "total_cost": 81360.428,
+    "total_return": 0.088236,
+    "win_rate": 0.353887
   },
   "next_rebalance_in_trading_days": "6",
   "planned_orders": "0",
@@ -27,7 +27,7 @@
     "002915.SZ"
   ],
   "signal_date": "2026-12-31",
-  "updated_at": "2026-12-31T20:54:22+08:00",
+  "updated_at": "2026-12-31T23:06:15+08:00",
   "watch_symbols": [
     "002875.SZ",
     "002896.SZ",
