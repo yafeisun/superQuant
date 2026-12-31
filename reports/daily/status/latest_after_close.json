@@ -1,12 +1,9 @@
 {
-  "generated_at": "2026-12-30T16:01:48",
+  "generated_at": "2026-12-31T16:19:43",
   "job": "after_close",
-  "status": "ok",
+  "status": "skipped_non_trading_day",
   "severity": "info",
-  "trading_day": "2026-12-30",
-  "message": "after-close selection completed",
-  "details": {
-    "output_dir": "reports/daily/20261230",
-    "eligible_symbols": 7
-  }
+  "trading_day": "2027-01-01",
+  "message": "target date is not an A-share trading day",
+  "details": {}
 }
