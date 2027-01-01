@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T16:19:43",
+  "generated_at": "2027-01-01T16:36:28",
   "job": "after_close",
   "status": "skipped_non_trading_day",
   "severity": "info",
-  "trading_day": "2027-01-01",
+  "trading_day": "2027-01-02",
   "message": "target date is not an A-share trading day",
   "details": {}
 }

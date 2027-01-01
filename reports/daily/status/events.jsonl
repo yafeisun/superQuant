@@ -90,3 +90,4 @@
 {"generated_at": "2026-12-29T16:31:13", "job": "after_close", "status": "ok", "severity": "info", "trading_day": "2026-12-29", "message": "after-close selection completed", "details": {"output_dir": "reports/daily/20261229", "eligible_symbols": 4}}
 {"generated_at": "2026-12-30T16:01:48", "job": "after_close", "status": "ok", "severity": "info", "trading_day": "2026-12-30", "message": "after-close selection completed", "details": {"output_dir": "reports/daily/20261230", "eligible_symbols": 7}}
 {"generated_at": "2026-12-31T16:19:43", "job": "after_close", "status": "skipped_non_trading_day", "severity": "info", "trading_day": "2027-01-01", "message": "target date is not an A-share trading day", "details": {}}
+{"generated_at": "2027-01-01T16:36:28", "job": "after_close", "status": "skipped_non_trading_day", "severity": "info", "trading_day": "2027-01-02", "message": "target date is not an A-share trading day", "details": {}}
